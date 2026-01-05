@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "GenocideRMX";
+  src:
+    url("./fonts/GENOCIDE_RMX.ttf") format("truetype");
+  font-weight: normal;
+}
+@font-face {
+  font-family: "Clubland";
+  src:
+    url("./fonts/Clubland.ttf") format("truetype");
+  font-weight: normal;
+}
