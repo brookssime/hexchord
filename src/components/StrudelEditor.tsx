@@ -74,14 +74,6 @@ export const StrudelEditor = ({
   };
 
   useEffect(() => {
-    const interval = setInterval(() => {
-      console.log(capturedNotes);
-    }, 1000);
-
-    return () => clearInterval(interval);
-  }, [capturedNotes]);
-
-  useEffect(() => {
     if (needsUpdate) {
       updateStrudelEditor(saveNotes());
     }
