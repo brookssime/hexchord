@@ -8,6 +8,6 @@ This basic example was built to test the idea. Further work might read colors fr
 2. npm run dev
 
 # How to use
-Pick a few colors, add them to the editor, and press start.
+Pick a color, add it to the editor by pressing enter, and press start. Chain colors together and play with the voicing for a more pleasing sound.
 
 <img width="2522" height="1318" alt="image" src="https://github.com/user-attachments/assets/adcaa8f9-e45d-40aa-aacf-80013f0729f4" />
